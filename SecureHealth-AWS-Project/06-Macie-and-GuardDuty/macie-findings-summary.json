@@ -1,0 +1,8 @@
+{
+    "countsByGroup": [
+        {
+            "count": 1,
+            "groupKey": "SensitiveData:S3Object/Multiple"
+        }
+    ]
+}

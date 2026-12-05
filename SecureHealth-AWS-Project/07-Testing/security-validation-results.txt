@@ -1,0 +1,106 @@
+=== SecureHealth Security Validation ===
+1. Confidential Bucket Public Access
+{
+    "PublicAccessBlockConfiguration": {
+        "BlockPublicAcls": true,
+        "IgnorePublicAcls": true,
+        "BlockPublicPolicy": true,
+        "RestrictPublicBuckets": true
+    }
+}
+2. Restricted Bucket Public Access
+{
+    "PublicAccessBlockConfiguration": {
+        "BlockPublicAcls": true,
+        "IgnorePublicAcls": true,
+        "BlockPublicPolicy": true,
+        "RestrictPublicBuckets": true
+    }
+}
+3. Confidential Bucket Encryption
+{
+    "ServerSideEncryptionConfiguration": {
+        "Rules": [
+            {
+                "ApplyServerSideEncryptionByDefault": {
+                    "SSEAlgorithm": "aws:kms",
+                    "KMSMasterKeyID": "arn:aws:kms:eu-north-1:111122223333:key/<CONFIDENTIAL_KEY_ID>"
+                },
+                "BucketKeyEnabled": true,
+                "BlockedEncryptionTypes": {
+                    "EncryptionType": [
+                        "SSE-C"
+                    ]
+                }
+            }
+        ]
+    }
+}
+4. Restricted Bucket Encryption
+{
+    "ServerSideEncryptionConfiguration": {
+        "Rules": [
+            {
+                "ApplyServerSideEncryptionByDefault": {
+                    "SSEAlgorithm": "aws:kms",
+                    "KMSMasterKeyID": "arn:aws:kms:eu-north-1:111122223333:key/<RESTRICTED_KEY_ID>"
+                },
+                "BucketKeyEnabled": true,
+                "BlockedEncryptionTypes": {
+                    "EncryptionType": [
+                        "SSE-C"
+                    ]
+                }
+            }
+        ]
+    }
+}
+5. S3 Versioning
+{
+    "Status": "Enabled"
+}
+6. KMS Key Rotation
+{
+    "KeyRotationEnabled": true,
+    "KeyId": "arn:aws:kms:eu-north-1:111122223333:key/<CONFIDENTIAL_KEY_ID>",
+    "RotationPeriodInDays": 365,
+    "NextRotationDate": "2027-11-24T23:34:13.118000+00:00"
+}
+{
+    "KeyRotationEnabled": true,
+    "KeyId": "arn:aws:kms:eu-north-1:111122223333:key/<RESTRICTED_KEY_ID>",
+    "RotationPeriodInDays": 365,
+    "NextRotationDate": "2027-11-24T23:33:30.691000+00:00"
+}
+{
+    "KeyRotationEnabled": true,
+    "KeyId": "arn:aws:kms:eu-north-1:111122223333:key/<INFRA_KEY_ID>",
+    "RotationPeriodInDays": 365,
+    "NextRotationDate": "2027-11-24T23:33:54.565000+00:00"
+}
+7. RDS TLS Configuration
+[
+    {
+        "ParameterName": "require_secure_transport",
+        "ParameterValue": "1",
+        "Description": "Whether client connections to the server are required to use some form of secure transport.",
+        "Source": "user",
+        "ApplyType": "dynamic",
+        "DataType": "boolean",
+        "AllowedValues": "0,1",
+        "IsModifiable": true,
+        "ApplyMethod": "immediate"
+    }
+]
+8. Secrets Manager Rotation
+true
+9. API Gateway Protection
+{
+    "APIKeyRequired": true,
+    "Authorization": "NONE"
+}
+10. Macie Status
+"ENABLED"
+11. GuardDuty Status
+"ENABLED"
+=== Configuration Checks Completed ===

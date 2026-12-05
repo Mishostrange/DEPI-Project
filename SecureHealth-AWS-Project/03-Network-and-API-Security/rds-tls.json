@@ -1,0 +1,13 @@
+[
+    {
+        "ParameterName": "require_secure_transport",
+        "ParameterValue": "1",
+        "Description": "Whether client connections to the server are required to use some form of secure transport.",
+        "Source": "user",
+        "ApplyType": "dynamic",
+        "DataType": "boolean",
+        "AllowedValues": "0,1",
+        "IsModifiable": true,
+        "ApplyMethod": "immediate"
+    }
+]

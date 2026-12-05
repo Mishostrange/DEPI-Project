@@ -1,0 +1,34 @@
+{
+    "VpcEndpoints": [
+        {
+            "VpcEndpointId": "<VPCE_ID_6>",
+            "VpcEndpointType": "Gateway",
+            "VpcId": "<VPC_ID_2>",
+            "ServiceName": "com.amazonaws.eu-north-1.s3",
+            "State": "available",
+            "PolicyDocument": "{\"Version\":\"2008-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":\"*\",\"Action\":\"*\",\"Resource\":\"*\"}]}",
+            "RouteTableIds": [
+                "<RTB_ID_7>"
+            ],
+            "SubnetIds": [],
+            "Groups": [],
+            "IpAddressType": "ipv4",
+            "DnsOptions": {
+                "DnsRecordIpType": "service-defined"
+            },
+            "PrivateDnsEnabled": false,
+            "RequesterManaged": false,
+            "NetworkInterfaceIds": [],
+            "DnsEntries": [],
+            "CreationTimestamp": "2026-11-27T02:06:30+00:00",
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "securehealth-s3-endpoint"
+                }
+            ],
+            "OwnerId": "111122223333",
+            "ServiceRegion": "eu-north-1"
+        }
+    ]
+}

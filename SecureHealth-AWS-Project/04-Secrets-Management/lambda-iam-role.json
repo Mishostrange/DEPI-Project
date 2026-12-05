@@ -1,0 +1,28 @@
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "SecureHealthAppRole",
+        "RoleId": "<ROLE_ID>",
+        "Arn": "arn:aws:iam::111122223333:role/SecureHealthAppRole",
+        "CreateDate": "2026-11-27T01:20:05+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "lambda.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "Description": "Allows Lambda functions to call AWS services on your behalf.",
+        "MaxSessionDuration": 3600,
+        "MaxSigninSessionDuration": 3600,
+        "RoleLastUsed": {
+            "LastUsedDate": "2026-12-04T16:07:28+00:00",
+            "Region": "eu-north-1"
+        }
+    }
+}

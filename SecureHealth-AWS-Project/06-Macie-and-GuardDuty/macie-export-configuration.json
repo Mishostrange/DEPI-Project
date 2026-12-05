@@ -1,0 +1,9 @@
+{
+    "configuration": {
+        "s3Destination": {
+            "bucketName": "securehealth-macie-results-111122223333",
+            "keyPrefix": "discovery-results/",
+            "kmsKeyArn": "arn:aws:kms:eu-north-1:111122223333:key/<INFRA_KEY_ID>"
+        }
+    }
+}

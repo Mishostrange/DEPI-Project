@@ -1,0 +1,17 @@
+{
+    "id": "<REST_API_ID>",
+    "name": "SecureHealth-API",
+    "createdDate": "2026-11-27T01:40:29+00:00",
+    "apiKeySource": "HEADER",
+    "endpointConfiguration": {
+        "types": [
+            "REGIONAL"
+        ],
+        "ipAddressType": "ipv4"
+    },
+    "tags": {},
+    "disableExecuteApiEndpoint": false,
+    "rootResourceId": "<ROOT_RESOURCE_ID>",
+    "securityPolicy": "TLS_1_0",
+    "apiStatus": "AVAILABLE"
+}

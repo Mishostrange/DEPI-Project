@@ -1,0 +1,17 @@
+{
+    "Parameters": [
+        {
+            "Name": "/securehealth/prod/app-config",
+            "ARN": "arn:aws:ssm:eu-north-1:111122223333:parameter/securehealth/prod/app-config",
+            "Type": "SecureString",
+            "KeyId": "alias/securehealth-infra",
+            "LastModifiedDate": "2026-11-27T01:24:12.204000+00:00",
+            "LastModifiedUser": "arn:aws:iam::111122223333:user/EXAMPLE",
+            "Description": "\tSecure application configuration",
+            "Version": 1,
+            "Tier": "Standard",
+            "Policies": [],
+            "DataType": "text"
+        }
+    ]
+}

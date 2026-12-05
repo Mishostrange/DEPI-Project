@@ -1,0 +1,29 @@
+{
+    "CertificateSummaryList": [
+        {
+            "CertificateArn": "arn:aws:acm:eu-north-1:111122223333:certificate/<REDACTED_UUID>",
+            "DomainName": "securehealth.example.com",
+            "SubjectAlternativeNameSummaries": [
+                "securehealth.example.com"
+            ],
+            "HasAdditionalSubjectAlternativeNames": false,
+            "Status": "ISSUED",
+            "Type": "IMPORTED",
+            "KeyAlgorithm": "RSA-2048",
+            "KeyUsages": [
+                "ANY"
+            ],
+            "ExtendedKeyUsages": [
+                "NONE"
+            ],
+            "ExportOption": "DISABLED",
+            "InUse": true,
+            "RenewalEligibility": "INELIGIBLE",
+            "NotBefore": "2026-11-26T23:29:44+00:00",
+            "NotAfter": "2026-12-26T23:29:44+00:00",
+            "CreatedAt": "2026-11-26T23:46:39.951000+00:00",
+            "ImportedAt": "2026-11-26T23:46:39.951000+00:00",
+            "CertificateKeyPairOrigin": "CUSTOMER_PROVIDED"
+        }
+    ]
+}

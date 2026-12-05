@@ -1,0 +1,20 @@
+{
+    "id": "<USAGE_PLAN_ID>",
+    "name": "securehealth-usage-plan",
+    "apiStages": [
+        {
+            "apiId": "<REST_API_ID>",
+            "stage": "prod"
+        }
+    ],
+    "throttle": {
+        "burstLimit": 100,
+        "rateLimit": 5.0
+    },
+    "quota": {
+        "limit": 1000,
+        "offset": 0,
+        "period": "DAY"
+    },
+    "tags": {}
+}

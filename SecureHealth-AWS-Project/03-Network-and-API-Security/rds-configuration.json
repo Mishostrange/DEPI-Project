@@ -1,0 +1,112 @@
+{
+    "DBInstances": [
+        {
+            "DBInstanceIdentifier": "securehealth-db",
+            "DBInstanceClass": "db.t4g.micro",
+            "Engine": "mysql",
+            "DBInstanceStatus": "available",
+            "MasterUsername": "REDACTED",
+            "Endpoint": {
+                "Address": "db.example.invalid",
+                "Port": 3306,
+                "HostedZoneId": "Z3MPDEQW7KHUGY"
+            },
+            "AllocatedStorage": 20,
+            "InstanceCreateTime": "2026-11-25T16:16:35.140000+00:00",
+            "PreferredBackupWindow": "05:50-06:20",
+            "BackupRetentionPeriod": 1,
+            "DBSecurityGroups": [],
+            "VpcSecurityGroups": [
+                {
+                    "VpcSecurityGroupId": "<SG_ID_1>",
+                    "Status": "active"
+                }
+            ],
+            "DBParameterGroups": [
+                {
+                    "DBParameterGroupName": "securehealth-tls-group",
+                    "ParameterApplyStatus": "in-sync"
+                }
+            ],
+            "AvailabilityZone": "eu-north-1b",
+            "DBSubnetGroup": {
+                "DBSubnetGroupName": "default-<VPC_ID_2>",
+                "DBSubnetGroupDescription": "Created from the RDS Management Console",
+                "VpcId": "<VPC_ID_2>",
+                "SubnetGroupStatus": "Complete",
+                "Subnets": [
+                    {
+                        "SubnetIdentifier": "<SUBNET_ID_3>",
+                        "SubnetAvailabilityZone": {
+                            "Name": "eu-north-1c"
+                        },
+                        "SubnetOutpost": {},
+                        "SubnetStatus": "Active"
+                    },
+                    {
+                        "SubnetIdentifier": "<SUBNET_ID_4>",
+                        "SubnetAvailabilityZone": {
+                            "Name": "eu-north-1b"
+                        },
+                        "SubnetOutpost": {},
+                        "SubnetStatus": "Active"
+                    },
+                    {
+                        "SubnetIdentifier": "<SUBNET_ID_5>",
+                        "SubnetAvailabilityZone": {
+                            "Name": "eu-north-1a"
+                        },
+                        "SubnetOutpost": {},
+                        "SubnetStatus": "Active"
+                    }
+                ]
+            },
+            "PreferredMaintenanceWindow": "thu:23:14-thu:23:44",
+            "UpgradeRolloutOrder": "second",
+            "PendingModifiedValues": {},
+            "LatestRestorableTime": "2026-12-04T19:24:35+00:00",
+            "MultiAZ": false,
+            "EngineVersion": "8.4.11",
+            "AutoMinorVersionUpgrade": true,
+            "ReadReplicaDBInstanceIdentifiers": [],
+            "LicenseModel": "general-public-license",
+            "Iops": 3000,
+            "StorageThroughput": 125,
+            "OptionGroupMemberships": [
+                {
+                    "OptionGroupName": "default:mysql-8-4",
+                    "Status": "in-sync"
+                }
+            ],
+            "PubliclyAccessible": false,
+            "StorageType": "gp3",
+            "DbInstancePort": 0,
+            "StorageEncrypted": true,
+            "KmsKeyId": "arn:aws:kms:eu-north-1:111122223333:key/<INFRA_KEY_ID>",
+            "DbiResourceId": "<DB_RESOURCE_ID>",
+            "CACertificateIdentifier": "rds-ca-rsa2048-g1",
+            "DomainMemberships": [],
+            "CopyTagsToSnapshot": true,
+            "MonitoringInterval": 0,
+            "DBInstanceArn": "arn:aws:rds:eu-north-1:111122223333:db:securehealth-db",
+            "IAMDatabaseAuthenticationEnabled": false,
+            "DatabaseInsightsMode": "standard",
+            "PerformanceInsightsEnabled": false,
+            "DeletionProtection": false,
+            "AssociatedRoles": [],
+            "MaxAllocatedStorage": 1000,
+            "TagList": [],
+            "CustomerOwnedIpEnabled": false,
+            "NetworkType": "IPV4",
+            "ActivityStreamStatus": "stopped",
+            "BackupTarget": "region",
+            "CertificateDetails": {
+                "CAIdentifier": "rds-ca-rsa2048-g1",
+                "ValidTill": "2027-11-25T16:15:05+00:00"
+            },
+            "DedicatedLogVolume": false,
+            "IsStorageConfigUpgradeAvailable": false,
+            "EngineLifecycleSupport": "open-source-rds-extended-support-disabled"
+        }
+    ]
+}

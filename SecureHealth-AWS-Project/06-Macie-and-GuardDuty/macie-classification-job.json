@@ -1,0 +1,57 @@
+{
+    "allowListIds": [],
+    "clientToken": "<REDACTED_UUID>",
+    "createdAt": "2026-12-04T18:18:22.432262+00:00",
+    "customDataIdentifierIds": [],
+    "description": "One-time sensitive data discovery scan to identify sensitive information in synthetic healthcare test data for the SecureHealth project.",
+    "initialRun": false,
+    "jobArn": "arn:aws:macie2:eu-north-1:111122223333:classification-job/<MACIE_JOB_ID>",
+    "jobId": "<MACIE_JOB_ID>",
+    "jobStatus": "COMPLETE",
+    "jobType": "ONE_TIME",
+    "lastRunErrorStatus": {
+        "code": "NONE"
+    },
+    "lastRunTime": "2026-12-04T18:18:27.641697+00:00",
+    "managedDataIdentifierSelector": "RECOMMENDED",
+    "name": "securehealth-sensitive-data-discovery",
+    "s3JobDefinition": {
+        "bucketDefinitions": [
+            {
+                "accountId": "111122223333",
+                "buckets": [
+                    "securehealth-test"
+                ]
+            }
+        ],
+        "scoping": {
+            "excludes": {
+                "and": []
+            },
+            "includes": {
+                "and": [
+                    {
+                        "simpleScopeTerm": {
+                            "comparator": "EQ",
+                            "key": "OBJECT_EXTENSION",
+                            "values": [
+                                "csv"
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "samplingPercentage": 100,
+    "statistics": {
+        "approximateNumberOfObjectsToProcess": 0.0,
+        "numberOfRuns": 1.0
+    },
+    "tags": {
+        "Project": "SecureHealth",
+        "Environment": "Testing",
+        "Purpose": "SensitiveDataDiscovery",
+        "ManagedBy": "SecurityTeam"
+    }
+}
